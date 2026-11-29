@@ -1,6 +1,5 @@
-package com.apirra.api.identity;
+package com.apirra.api;
 
-import com.apirra.api.ApirraApiApplication;
 import org.junit.jupiter.api.Test;
 import org.springframework.modulith.core.ApplicationModules;
 
