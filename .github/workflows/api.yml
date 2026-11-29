@@ -1,0 +1,39 @@
+name: APIRRA API CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apirra-api/**'
+      - '.github/workflows/api.yml'
+
+  pull_request:
+    paths:
+      - 'apirra-api/**'
+      - '.github/workflows/api.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and Verify API
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: apirra-api
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+
+      - name: Verify with Maven
+        run: ./mvnw verify
