@@ -5,26 +5,26 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.2.0</version>
+		<version>4.1.1</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.apirra</groupId>
 	<artifactId>apirra-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
-	<url/>
+	<name>Apirra API</name>
+	<description>Backend API for Apirra, an open-source API explorer.</description>
+	<url>https://github.com/malinda-sampath/apirra-saas-backend</url>
 	<licenses>
-		<license/>
+		<license>
+			<name>Apache License, Version 2.0</name>
+			<url>https://www.apache.org/licenses/LICENSE-2.0</url>
+			<distribution>repo</distribution>
+		</license>
 	</licenses>
-	<developers>
-		<developer/>
-	</developers>
 	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
+		<connection>scm:git:https://github.com/malinda-sampath/apirra-saas-backend.git</connection>
+		<developerConnection>scm:git:git@github.com:malinda-sampath/apirra-saas-backend.git</developerConnection>
+		<url>https://github.com/malinda-sampath/apirra-saas-backend</url>
 	</scm>
 	<properties>
 		<java.version>25</java.version>
